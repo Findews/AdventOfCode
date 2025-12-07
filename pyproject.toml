@@ -1,9 +1,10 @@
-[tool.poetry]
+[project]
 name = "adventofcode"
 version = "0.1.0"
 description = ""
-authors = ["Synnøve Krog <161812534+SynnoveKrog@users.noreply.github.com>"]
+authors = [{name="Synnøve Krog", email="161812534+SynnoveKrog@users.noreply.github.com>"}]
 readme = "README.md"
+
 
 [tool.poetry.dependencies]
 python = "^3.11"
